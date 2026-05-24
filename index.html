@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sam Your Weatherman - Coming Soon</title>
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            text-align: center; 
+            padding: 50px; 
+            background: linear-gradient(to bottom, #87CEEB, #E0F7FA); /* Sky gradient */
+            color: #333; 
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        h1 { 
+            color: #0056b3; 
+            font-size: 3.5rem; 
+            margin-bottom: 10px; 
+            text-shadow: 2px 2px 4px rgba(255,255,255,0.8);
+        }
+        .subtitle { 
+            font-size: 1.5rem; 
+            color: #444; 
+            margin-bottom: 30px; 
+            font-weight: 500;
+        }
+        .cloud { 
+            font-size: 80px; 
+            margin-bottom: 20px; 
+            animation: float 3s ease-in-out infinite; 
+            display: inline-block;
+        }
+        .footer {
+            margin-top: 50px;
+            font-size: 0.9rem;
+            color: #666;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body>
+    <!-- The Content -->
+    <div class="cloud">☁️🌤️⛈️</div>
+    <h1>Sam Your Weatherman</h1>
+    <div class="subtitle">Accurate Forecasts. Coming Soon.</div>
+    <p><em>Stay tuned for your local weather updates!</em></p>
+    
+    <div class="footer">
+        <p>&copy; 2026 Sam Your Weatherman. All rights reserved.</p>
+    </div>
+</body>
+</html>
